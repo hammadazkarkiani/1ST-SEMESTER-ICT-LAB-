@@ -1,0 +1,32 @@
+INPUT DEVICES :
+               Input devices are hardware devices used to enter data and instructions into a computer.
+EXAMPLES:
+	1 Keybord 
+	2 Mouse
+	3 scanner 
+	4 Microphone 
+	5 joystick
+	6 webcam 
+OUTPUT DE DEVICES :
+		Output devices are hardware devices that display or produce the result of processed data form a 
+computer.
+EXAMPLES:
+	1 Moniter 
+	2 printer 
+	3 speaker 
+	4 projector 
+	5 plotter
+	6 Headphones
+STORAGE DEVIDES :
+		Storage devices are hardware devices used to store data , information , and files for future use.
+EXAMPLES:
+	1 USB flash drive 
+k	2 Hard disk drive HDD
+	3 solid state drive SSD
+	4 digital versatile disc DVD
+	5 compact desc CD
+	6 memory card SD CARD 
+
+
+		
+	
